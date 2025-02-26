@@ -1,5 +1,7 @@
 Modelo conceptual 
-* [Enunciado del proyecto](enunciado del proyecto.md)
+* [Enunciado del Proyecto](./Enunciado-del-Proyecto)
+* [Modelo Conceptual](./Modelo-Conceptual)
+
 
 Análisis 
 
