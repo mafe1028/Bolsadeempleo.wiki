@@ -1,5 +1,5 @@
 ## Modelo conceptual 
-* [home](./home)
+* [Home](./home)
 * [Enunciado del Proyecto](./Enunciado-del-Proyecto)
 * [Modelo Conceptual](./Modelo-Conceptual)
 
